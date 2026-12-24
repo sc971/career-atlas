@@ -1,3992 +1,3992 @@
 {
  "Microsoft": {
-  "jobs": 10,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "jobs": 50,
+  "error": null,
   "connector": "eightfold_pcsx",
-  "at": "2026-12-23 08:50"
+  "at": "2026-12-24 08:55"
  },
  "Google": {
   "jobs": 50,
   "error": null,
   "connector": "google",
-  "at": "2026-12-23 08:50"
+  "at": "2026-12-24 08:55"
  },
  "Apple": {
   "jobs": 50,
   "error": null,
   "connector": "apple",
-  "at": "2026-12-23 08:50"
+  "at": "2026-12-24 08:55"
  },
  "Amazon": {
   "jobs": 50,
   "error": null,
   "connector": "amazon",
-  "at": "2026-12-23 08:50"
+  "at": "2026-12-24 08:55"
  },
  "Oracle": {
   "jobs": 50,
   "error": null,
   "connector": "oracle_hcm",
-  "at": "2026-12-23 08:51"
+  "at": "2026-12-24 08:56"
  },
  "Dow": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:51"
+  "at": "2026-12-24 08:56"
  },
  "Equinor": {
   "jobs": 6,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:51"
+  "at": "2026-12-24 08:57"
  },
  "EDGE Group": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:53"
+  "at": "2026-12-24 08:58"
  },
  "SABIC": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:53"
+  "at": "2026-12-24 08:58"
  },
  "ADNOC": {
   "jobs": 50,
   "error": null,
   "connector": "jsonld",
-  "at": "2026-12-23 08:56"
+  "at": "2026-12-24 08:59"
  },
  "ENOC": {
   "jobs": 1,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:56"
+  "at": "2026-12-24 09:00"
  },
  "Saudi Aramco": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "SAP": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "Adobe": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "Cisco": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "Workday": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "HP": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "NVIDIA": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "Qualcomm": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 08:57"
+  "at": "2026-12-24 09:01"
  },
  "Accenture": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Snowflake": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Palantir": {
   "jobs": 50,
   "error": null,
   "connector": "lever",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Airbus": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Boeing": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Northrop Grumman": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "GE Aerospace": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Thales": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "ArianeGroup": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Ryanair": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Etihad Airways": {
   "jobs": 0,
   "error": null,
   "connector": "smartrecruiters",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Singapore Airlines": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "United Airlines": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "American Airlines": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:01"
  },
  "Southwest Airlines": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:02"
  },
  "Air Canada": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:58"
+  "at": "2026-12-24 09:02"
  },
  "Wizz Air": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:59"
+  "at": "2026-12-24 09:03"
  },
  "BASF": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 08:59"
+  "at": "2026-12-24 09:03"
  },
  "DuPont": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 08:59"
+  "at": "2026-12-24 09:03"
  },
  "Syensqo": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:01"
+  "at": "2026-12-24 09:05"
  },
  "Arkema": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:01"
+  "at": "2026-12-24 09:05"
  },
  "Solvay": {
   "jobs": 15,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:01"
+  "at": "2026-12-24 09:05"
  },
  "Eastman": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:03"
+  "at": "2026-12-24 09:07"
  },
  "Wacker Chemie": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:03"
+  "at": "2026-12-24 09:07"
  },
  "Clariant": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "Lanxess": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "SCHOTT": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "ExxonMobil": {
-  "jobs": 0,
+  "jobs": 2,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "Chevron": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 404: NOT FOUND",
   "connector": "eightfold",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "BP": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "Vestas": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "GE Vernova": {
   "jobs": 50,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "RWE": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:08"
  },
  "Pfizer": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "Johnson & Johnson": {
   "jobs": 50,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "Roche": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "Merck KGaA": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "AstraZeneca": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "Amgen": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "JPMorgan Chase": {
   "jobs": 0,
   "error": "ValueError: not enough values to unpack (expected 2, got 1)",
   "connector": "oracle_hcm",
-  "at": "2026-12-23 09:04"
+  "at": "2026-12-24 09:09"
  },
  "Barclays": {
   "jobs": 50,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:05"
+  "at": "2026-12-24 09:09"
  },
  "Mastercard": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:05"
+  "at": "2026-12-24 09:09"
  },
  "Allianz": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:05"
+  "at": "2026-12-24 09:09"
  },
  "Swiss Re": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:10"
  },
  "DHL Group": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:10"
  },
  "Kuehne+Nagel": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:10"
  },
  "Procter & Gamble": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:10"
  },
  "Unilever": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:10"
  },
  "Coca-Cola": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:11"
  },
  "Mondelez": {
   "jobs": 0,
   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
   "connector": "phenom",
-  "at": "2026-12-23 09:06"
+  "at": "2026-12-24 09:11"
  },
  "Reckitt": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:07"
+  "at": "2026-12-24 09:12"
  },
  "Target": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:07"
+  "at": "2026-12-24 09:12"
  },
  "Home Depot": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:07"
+  "at": "2026-12-24 09:12"
  },
  "Nike": {
   "jobs": 50,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:08"
+  "at": "2026-12-24 09:12"
  },
  "Deutsche Telekom": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 09:08"
+  "at": "2026-12-24 09:12"
  },
  "Vodafone": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 09:08"
+  "at": "2026-12-24 09:12"
  },
  "Orange": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:08"
+  "at": "2026-12-24 09:12"
  },
  "Telefonica": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "AT&T": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "Ericsson": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "Nokia": {
   "jobs": 0,
   "error": "ValueError: not enough values to unpack (expected 2, got 1)",
   "connector": "oracle_hcm",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "ABB": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "Honeywell": {
   "jobs": 0,
   "error": "ValueError: not enough values to unpack (expected 2, got 1)",
   "connector": "oracle_hcm",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "Eaton": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "John Deere": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "connector": "eightfold",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "EY": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "Boston Consulting Group": {
   "jobs": 50,
   "error": null,
   "connector": "eightfold",
-  "at": "2026-12-23 09:09"
+  "at": "2026-12-24 09:14"
  },
  "Burberry": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:10"
+  "at": "2026-12-24 09:16"
  },
  "Hugo Boss": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:10"
+  "at": "2026-12-24 09:16"
  },
  "Estée Lauder": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: FORBIDDEN",
   "connector": "eightfold",
-  "at": "2026-12-23 09:10"
+  "at": "2026-12-24 09:16"
  },
  "Vattenfall": {
   "jobs": 50,
   "error": null,
   "connector": "jsonld",
-  "at": "2026-12-23 09:12"
+  "at": "2026-12-24 09:17"
  },
  "Fortum": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:12"
+  "at": "2026-12-24 09:17"
  },
  "Union Pacific": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:13"
+  "at": "2026-12-24 09:18"
  },
  "BNSF Railway": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:13"
+  "at": "2026-12-24 09:18"
  },
  "Alstom": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:14"
+  "at": "2026-12-24 09:20"
  },
  "Cushman & Wakefield": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:14"
+  "at": "2026-12-24 09:20"
  },
  "Colliers": {
   "jobs": 50,
   "error": null,
   "connector": "jsonld",
-  "at": "2026-12-23 09:16"
+  "at": "2026-12-24 09:21"
  },
  "The Walt Disney Company": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:16"
+  "at": "2026-12-24 09:21"
  },
  "Warner Bros. Discovery": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:16"
+  "at": "2026-12-24 09:21"
  },
  "Paramount": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Comcast": {
   "jobs": 50,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "BBC": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Pearson": {
   "jobs": 0,
   "error": "ValueError: not enough values to unpack (expected 2, got 1)",
   "connector": "oracle_hcm",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Elsevier": {
   "jobs": 40,
   "error": null,
   "connector": "workday",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Waste Management": {
   "jobs": 0,
   "error": "ValueError: not enough values to unpack (expected 2, got 1)",
   "connector": "oracle_hcm",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Republic Services": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Remondis": {
   "jobs": 0,
   "error": null,
   "connector": "jsonld",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "PreZero": {
   "jobs": 0,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Clean Harbors": {
   "jobs": 0,
   "error": "ValueError: not enough values to unpack (expected 2, got 1)",
   "connector": "oracle_hcm",
-  "at": "2026-12-23 09:17"
+  "at": "2026-12-24 09:23"
  },
  "Severn Trent": {
   "jobs": 50,
   "error": null,
   "connector": "successfactors",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ecolab": {
   "jobs": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "connector": "phenom",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Meta": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Salesforce": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "IBM": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ServiceNow": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Intuit": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Dell Technologies": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AMD": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Broadcom": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Atlassian": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tencent": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Alibaba": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Intel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "TSMC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Samsung Electronics": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ASML": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Applied Materials": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lam Research": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "KLA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Micron": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SK hynix": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Arm": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Texas Instruments": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Infineon": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "STMicroelectronics": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NXP Semiconductors": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Marvell": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "MediaTek": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "GlobalFoundries": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tokyo Electron": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Renesas": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Analog Devices": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "onsemi": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Toyota": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Volkswagen Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mercedes-Benz Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BMW Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Stellantis": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ford": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "General Motors": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tesla": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hyundai Motor": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Honda": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nissan": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Renault": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Volvo Cars": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BYD": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Porsche": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Continental": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bosch": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ZF Friedrichshafen": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Denso": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Valeo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aptiv": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Magna International": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Michelin": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Forvia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "RTX": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lockheed Martin": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Safran": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rolls-Royce": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Leonardo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Embraer": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Dassault Aviation": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bombardier": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Honeywell Aerospace": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "L3Harris": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BAE Systems": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SpaceX": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Blue Origin": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mitsubishi Heavy Industries": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kawasaki Heavy Industries": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rheinmetall": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "MTU Aero Engines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Parker Hannifin": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Moog": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lufthansa Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Air France-KLM": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "IAG (British Airways)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "easyJet": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Turkish Airlines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Emirates": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Qatar Airways": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cathay Pacific": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ANA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Japan Airlines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Delta Air Lines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Qantas": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Pegasus Airlines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "EVA Air": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Korean Air": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "China Southern Airlines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "LATAM Airlines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Evonik": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Covestro": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "LyondellBasell": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "INEOS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mitsubishi Chemical": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Celanese": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ExxonMobil Chemical": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Shell Chemicals": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "TotalEnergies": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "LG Chem": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Formosa Plastics": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Huntsman": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Toray": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kuraray": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Saint-Gobain": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AGC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Guardian Industries": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NSG Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Corning": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Owens-Illinois (O-I Glass)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Xinyi Glass": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Şişecam": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Vitro": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CRH": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Holcim": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Heidelberg Materials": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cemex": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Knauf": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kingspan": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sika": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ArcelorMittal": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nippon Steel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JFE Steel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tata Steel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Vesuvius": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ROCKWOOL": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Owens Corning": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wienerberger": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Shell": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PetroChina": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sinopec": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CNOOC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Eni": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Repsol": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ConocoPhillips": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Occidental Petroleum": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "QatarEnergy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Petronas": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Phillips 66": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Valero": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Marathon Petroleum": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Woodside Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Baker Hughes": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SLB": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Halliburton": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Technip Energies": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NextEra Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ørsted": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Iberdrola": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Enel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Siemens Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Goldwind": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Canadian Solar": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JinkoSolar": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "LONGi": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "First Solar": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "E.ON": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Engie": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "EDF": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "EDP": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Brookfield Renewable": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sungrow": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nordex": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Acciona Energía": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SolarEdge": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Schneider Electric": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Fluence": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bloom Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Novartis": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Merck & Co.": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sanofi": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "GSK": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AbbVie": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bayer": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bristol Myers Squibb": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Eli Lilly": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Novo Nordisk": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Biogen": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Gilead Sciences": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Takeda": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Boehringer Ingelheim": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CSL": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Moderna": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Vertex Pharmaceuticals": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Regeneron": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lonza": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Genentech": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Medtronic": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Siemens Healthineers": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "GE HealthCare": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Philips": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Stryker": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Abbott": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Boston Scientific": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Becton Dickinson": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Zimmer Biomet": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Fresenius": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Fresenius Medical Care": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ramsay Health Care": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "HCA Healthcare": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "UnitedHealth Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cigna": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Elevance Health": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kaiser Permanente": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Baxter": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Olympus": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Draeger": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ResMed": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Intuitive Surgical": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Terumo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Getinge": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cardinal Health": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bank of America": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Citigroup": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Goldman Sachs": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Morgan Stanley": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wells Fargo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "HSBC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "UBS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Deutsche Bank": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BNP Paribas": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Crédit Agricole": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Santander": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ING": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "UniCredit": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Commerzbank": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Standard Chartered": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BlackRock": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Visa": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "American Express": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PayPal": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Société Générale": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lloyds Banking Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Fidelity Investments": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AXA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Zurich Insurance": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Munich Re": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Generali": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AIG": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Chubb": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Prudential plc": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "MetLife": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ping An": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aviva": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hannover Re": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "HDI/Talanx": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ERGO": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "State Farm": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Progressive": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nationwide": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tokio Marine": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sompo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NN Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mapfre": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CNP Assurances": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Baloise": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aflac": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "UPS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "FedEx": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Maersk": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "MSC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "DB Schenker": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "DSV": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CEVA Logistics": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "J.B. Hunt": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "C.H. Robinson": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "XPO": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SF Express": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Japan Post": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "DP World": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hapag-Lloyd": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Evergreen Marine": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Panalpina (legacy)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lufthansa Cargo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Amazon Logistics": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Geodis": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hellmann": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Fracht": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rhenus": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nippon Express": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nestlé": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PepsiCo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mars": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Danone": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kraft Heinz": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "General Mills": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Colgate-Palmolive": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "L'Oréal": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Henkel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kimberly-Clark": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AB InBev": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Heineken": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Diageo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Carlsberg": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ferrero": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Oatly": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tyson Foods": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JBS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cargill": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Philip Morris International": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Walmart": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Costco": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Schwarz Group (Lidl)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aldi": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Carrefour": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tesco": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Auchan": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Metro AG": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "REWE Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Edeka": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "IKEA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Inditex": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "H&M": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Zara": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Lowe's": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JD.com": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "eBay": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rakuten": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Adidas": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Decathlon": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BT Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Verizon": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "T-Mobile US": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Swisscom": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Telecom Italia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "KPN": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Telia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Telenor": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Huawei": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ZTE": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Samsung Networks": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rakuten Mobile": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Reliance Jio": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "China Mobile": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SK Telecom": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NTT": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "A1 Telekom": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Siemens": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mitsubishi Electric": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rockwell Automation": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Emerson": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "GE": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hitachi": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bosch Rexroth": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "FANUC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Yaskawa": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "KUKA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Omron": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Atlas Copco": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Caterpillar": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Komatsu": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CNH Industrial": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SKF": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sulzer": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Krones": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Festo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "General Dynamics": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Airbus Defence": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Saab": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Boeing Defense": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "KNDS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Diehl Defence": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Elbit Systems": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Israel Aerospace Industries": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hanwha Aerospace": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Naval Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "MBDA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kongsberg Defence": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Huntington Ingalls": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Oshkosh Defense": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PGZ": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Deloitte": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PwC": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "KPMG": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "McKinsey & Company": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bain & Company": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Oliver Wyman": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Roland Berger": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Capgemini": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "IBM Consulting": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kearney": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BearingPoint": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Alvarez & Marsal": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Grant Thornton": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "RSM": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "WSP": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AECOM": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Jacobs": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AtkinsRéalis": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cognizant": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Infosys": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tata Consultancy Services": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wipro": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "LVMH": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kering": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Chanel": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hermès": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Richemont": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Prada Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Moncler": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Rolex": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Swatch Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Patek Philippe": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Shiseido": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Coty": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Puig": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Puma": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "VF Corporation": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Levi Strauss & Co.": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ralph Lauren": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PVH": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ferragamo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Uniper": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Duke Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Southern Company": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Dominion Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Exelon": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PSEG": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Statkraft": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AES Corporation": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Eskom": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Tokyo Electric Power (TEPCO)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NRG Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Constellation Energy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Centrica": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SSE": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "National Grid": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ČEZ": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ADM": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bunge": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Louis Dreyfus Company": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Olam Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Corteva": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Syngenta": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bayer Crop Science": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kubota": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "AGCO": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Yara International": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nutrien": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Mosaic": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "FMC Corporation": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Valmont Industries": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Deere & Company": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Archer Daniels Midland": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wilmar International": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "KWS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "BASF Agricultural Solutions": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Limagrain": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Deutsche Bahn": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SNCF": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ÖBB": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "SBB": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Trenitalia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Renfe": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Eurostar": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PKP": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nederlandse Spoorwegen (NS)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JR East": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JR Central": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JR West": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Canadian National Railway": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Canadian Pacific Kansas City": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CSX": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Norfolk Southern": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "DB Cargo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Siemens Mobility": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hitachi Rail": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Stadler Rail": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Knorr-Bremse": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wabtec": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CBRE": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "JLL": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Savills": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Knight Frank": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Vonovia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "LEG Immobilien": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aroundtown": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Deutsche Wohnen": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Unibail-Rodamco-Westfield": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Klépierre": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Gecina": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Prologis": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Realty Income": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Brookfield Properties": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "DWS": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Blackstone Real Estate": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Swiss Prime Site": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "CA Immo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "PATRIZIA": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wüstenrot Immobilien": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "STRABAG Real Estate": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Skanska": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Hines": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Netflix": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Universal Music Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sony": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Fox Corporation": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "NBCUniversal": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Spotify": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Amazon MGM Studios": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Electronic Arts": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Nintendo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Take-Two Interactive": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Ubisoft": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bertelsmann": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "RTL Group": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Sky": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ITV": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Canal+": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "TikTok": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "YouTube": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Scholastic": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "McGraw Hill": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cengage": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wiley": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "RELX": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Thomson Reuters": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Duolingo": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Coursera": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Udemy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Chegg": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Khan Academy": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Bertelsmann Education": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "EF Education First": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Kaplan": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Instructure": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Stride": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Houghton Mifflin Harcourt": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Cambridge University Press & Assessment": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Oxford University Press": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "University of Oxford": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "University of Cambridge": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "ETH Zurich": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "TU Munich": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Veolia": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Suez": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "GFL Environmental": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Biffa": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "FCC Environment": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aqua America (Essential Utilities)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "American Water": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "United Utilities": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Thames Water": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Xylem": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Pentair": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Grundfos": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Badger Meter": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Aguas de Barcelona (Agbar)": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wessex Water": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Wasserverband Eifel-Rur": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Berliner Wasserbetriebe": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  },
  "Stadtwerke München": {
   "jobs": 0,
   "error": "no connector yet",
   "connector": "",
-  "at": "2026-12-23 09:18"
+  "at": "2026-12-24 09:24"
  }
 }
